@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple E-commerce Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>My Shop</h1>
+    <div id="cart-icon">🛒 <span id="cart-count">0</span></div>
+  </header>
+
+  <main>
+    <!-- 🔍 Filter Section -->
+    <section id="filters">
+      <label>Category:</label>
+      <select id="category-filter">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+      </select>
+    </section>
+
+    <!-- 🛍️ Products -->
+    <section id="product-list">
+      <!-- Products will be loaded here dynamically -->
+    </section>
+  </main>
+
+  <!-- 🛒 Cart Sidebar -->
+  <aside id="cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <p>Total: ₹<span id="cart-total">0</span></p>
+    <button id="checkout-btn">Checkout</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
